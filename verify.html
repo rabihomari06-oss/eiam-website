@@ -1,7 +1,7 @@
 <!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nachweis-Verifikation — verify.eiam.eu</title>
+<title>Verify a credential · verify.eiam.eu</title>
 <style>
   :root{
     --navy:#1B2A6B;--navy-dk:#131E4E;--navy-lt:#26368F;--gold:#C9A961;--gold-dk:#9F7E32;--silver:#EAEEF7;
@@ -99,51 +99,51 @@
   </div></div>
 
   <div class="head">
-    <div class="eyebrow">Nachweis-Verifikation</div>
-    <h1>Ist dieser Nachweis echt?</h1>
-    <p>Geben Sie die Verifikations-ID vom Siegel oder Zertifikat ein. Jeder gültige Nachweis ist hier überprüfbar.</p>
+    <div class="eyebrow">Credential verification</div>
+    <h1>Is this credential genuine?</h1>
+    <p>Enter the Verify-ID shown on the seal or certificate. Every valid credential can be checked here.</p>
   </div>
 
   <div class="container">
     <div class="searchbar">
-      <input id="idin" value="EIAM-2026-04871" spellcheck="false">
-      <button onclick="check()">Prüfen</button>
+      <input id="idin" value="EIAM-2026-04871" spellcheck="false" aria-label="Verify-ID">
+      <button onclick="check()">Check</button>
     </div>
     <div class="toggle">
-      <button id="tv" class="on" onclick="show('ok')">Gültiges Beispiel</button>
-      <button id="ti" onclick="show('no')">Ungültiges Beispiel</button>
+      <button id="tv" class="on" onclick="show('ok')">Valid example</button>
+      <button id="ti" onclick="show('no')">Invalid example</button>
     </div>
 
     <!-- VALID -->
     <div class="result" id="r-ok">
-      <div class="rhead ok"><span class="dot">✓</span> Gültiger Nachweis · verifiziert</div>
+      <div class="rhead ok"><span class="dot">✓</span> Valid credential · verified</div>
       <div class="rbody">
         <div class="fields">
-          <div class="field"><div class="k">Name</div><div class="v big">Max Mustermann</div></div>
-          <div class="field"><div class="k">Nachweis</div><div class="v">Certified Professional</div></div>
-          <div class="field"><div class="k">Kurs</div><div class="v">Angewandte Künstliche Intelligenz in der Praxis</div></div>
-          <div class="field"><div class="k">Ausstellendes Institut</div><div class="v">European Institute for Artificial Intelligence and Mentoring UG (haftungsbeschränkt)</div></div>
-          <div class="field"><div class="k">Ausgestellt</div><div class="v">15. Juli 2026</div></div>
-          <div class="field"><div class="k">Verifikations-ID</div><div class="v mono">EIAM-2026-04871</div></div>
+          <div class="field"><div class="k">Name</div><div class="v big">Jane Doe</div></div>
+          <div class="field"><div class="k">Credential</div><div class="v">Certified Professional in Applied Artificial Intelligence</div></div>
+          <div class="field"><div class="k">Programme</div><div class="v">Programme in Applied Artificial Intelligence</div></div>
+          <div class="field"><div class="k">Issuing institute</div><div class="v">European Institute for Artificial Intelligence and Mentoring UG (haftungsbeschränkt)</div></div>
+          <div class="field"><div class="k">Examined</div><div class="v">15 July 2026</div></div>
+          <div class="field"><div class="k">Verify-ID</div><div class="v mono">EIAM-2026-04871</div></div>
         </div>
         <div class="rseal">
           <svg viewBox="0 0 300 300"><use href="#roundbadge"/></svg>
-          <span class="cap">gültig</span>
+          <span class="cap">valid</span>
         </div>
-        <div class="disc"><strong>Privater Kompetenznachweis.</strong> Keine staatliche oder EU-Anerkennung.</div>
+        <div class="disc"><strong>Private credential.</strong> Not a state- or EU-recognised qualification.</div>
       </div>
     </div>
 
     <!-- INVALID -->
     <div class="result hidden" id="r-no">
-      <div class="rhead no"><span class="dot">!</span> Kein gültiger Nachweis gefunden</div>
+      <div class="rhead no"><span class="dot">!</span> No valid credential found</div>
       <div class="rbody no">
-        <p>Zu der eingegebenen ID liegt kein aktiver Nachweis vor. Mögliche Gründe: Tippfehler in der ID, der Nachweis wurde zurückgezogen, oder die ID gehört nicht zu diesem Institut. Bitte prüfen Sie die ID auf dem Original-Siegel oder -Zertifikat. Bei Zweifeln wenden Sie sich an <strong>pruefung@eiam.eu</strong>.</p>
+        <p>There is no active credential for the ID you entered. Possible reasons: a typo in the ID, the credential was withdrawn, or the ID does not belong to this institute. Please check the ID on the original seal or certificate. If in doubt, contact <strong>verify@eiam.eu</strong>.</p>
       </div>
     </div>
   </div>
 
-  <footer class="container">verify.eiam.eu · European Institute for Artificial Intelligence and Mentoring UG (haftungsbeschränkt) · Beispielseite (Mock). Fundierte Einschätzung, keine Rechtsberatung.</footer>
+  <footer class="container">verify.eiam.eu · European Institute for Artificial Intelligence and Mentoring UG (haftungsbeschränkt) · Example page (mock). Considered assessment, not legal advice.</footer>
 </div>
 
 <script>
